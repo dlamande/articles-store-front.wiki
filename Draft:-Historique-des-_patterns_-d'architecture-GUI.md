@@ -6,12 +6,12 @@
 afin de structurer une interface graphique permettant à l'utilisateur d'intéragir avec des données
 * l'une des premières approches visant à concevoir suivant la notion de "responsabilité" https://wiki.c2.com/?ModelViewControllerHistory
 * _pattern_ pour faire des UI réactives : une **VIEW**, pour se rafraîchir, s'"abonne" aux événements émis par un **MODEL**, déclenchés par un **CONTROLLER**  
-**User* ->sees-> **VIEW* ->subscribes to-> *MODEL* <-manipulates<- *CONTROLLER* <-controls<- **User**
-* Un _pattern Observer_ qui ne dit pas encore son nom ? [retrouver l'article de Reenskaug et Coplien sur l'rchitecture DCI à ce sujet]
+**User** ->sees-> **VIEW** ->subscribes to-> **MODEL** <-manipulates<- **CONTROLLER** <-uses<- **User**
+* Un _pattern Observer_ qui ne dit pas encore son nom ? [retrouver l'article de Reenskaug et Coplien sur l'architecture DCI à ce sujet]
 
 ## ATTENTION
 De nombreux _frameworks_ HTTP (Spring MVC, Ruby on Rails, Django etc) se disent MVC, mais c'est de la connerie.
-[https://www.tripled.io/08/11/2017/mvc-architecture/] De micro, c'est passé à macro.
+https://www.tripled.io/08/11/2017/mvc-architecture/. De micro, c'est passé à macro.
 
 ## Variations :
 - 1987 : _Presentation-Abstraction-Control_ (PAC)
@@ -26,7 +26,7 @@ De nombreux _frameworks_ HTTP (Spring MVC, Ruby on Rails, Django etc) se disent 
 
 ## "MVC does not scale" : vraiment ?
 
-Le souci : la bidirectionnalité : mais c'est faux, le MVC est unidirectionnel !!
+Le souci : la bidirectionnalité
 
 ## Une première solution : le _pattern_ **Flux**
 
