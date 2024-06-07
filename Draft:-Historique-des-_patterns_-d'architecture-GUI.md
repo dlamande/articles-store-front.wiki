@@ -49,3 +49,9 @@ https://rangle.io/blog/how-react-and-redux-brought-back-mvc-and-everyone-loved-i
 * controller <-> reducer
 * model <-> store + state
 * view <-> view
+
+
+
+Peut-être pas dire que Facebook a mal compris : notion galvaudée ?
+Faire court
+Contacter les personnes ?
